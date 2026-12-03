@@ -35,3 +35,7 @@ npm run lint
 npm run test
 npm run build
 ```
+
+## Remote Files（独立应用）
+
+仓库还包含一个独立的 React + Rust 远程文件管理器，保留现有 Vue 算力节点门户不变。Ubuntu 22.04 部署、认证和启动说明见 [`file-manager/README.md`](file-manager/README.md)。
