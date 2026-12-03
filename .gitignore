@@ -11,6 +11,10 @@ node_modules
 dist
 dist-ssr
 *.local
+/file-manager/backend/target
+/file-manager/frontend/node_modules
+/file-manager/frontend/dist
+/file-manager/frontend/*.tsbuildinfo
 
 # Editor directories and files
 .vscode/*
